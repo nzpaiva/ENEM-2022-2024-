@@ -87,6 +87,8 @@ ENEM-Data-Analysis/
 
 The score distributions for all analyzed editions closely follow a normal distribution, supporting the use of classical statistical methods. 
 
+<img width="2400" height="1800" alt="distribuição_2024" src="https://github.com/user-attachments/assets/4fc2feac-e63a-48c2-a86a-c069acbbd7f9" />
+
 ---
 
 ### Correlation Analysis
@@ -100,6 +102,8 @@ The strongest correlation was observed between:
 
 while Natural Sciences and Essay scores showed the weakest linear relationship. 
 
+<img width="2400" height="1800" alt="correlacao_por_areas_2024" src="https://github.com/user-attachments/assets/a3e00b6f-5a02-49f5-ae2d-520acd8affd3" />
+
 ---
 
 ### Multiple Linear Regression
@@ -108,6 +112,8 @@ A multiple linear regression model was developed to evaluate how socioeconomic a
 
 The analysis identified school administrative category and geographic location as the variables with the greatest explanatory power. 
 
+<img width="1146" height="688" alt="resultado_regre_vip" src="https://github.com/user-attachments/assets/3779cd73-c90b-46c9-93e4-69b72d0b4397" />
+
 ---
 
 ### Spatial Analysis
@@ -115,6 +121,8 @@ The analysis identified school administrative category and geographic location a
 Spatial statistics were applied using Global Moran's I to investigate regional clustering of average municipal scores.
 
 Results indicate significant positive spatial autocorrelation, suggesting that municipalities with higher average scores tend to be geographically close to one another.
+
+<img width="2400" height="1800" alt="distribuição_mapa_2024" src="https://github.com/user-attachments/assets/7daf0932-ab08-4914-a5fc-d3aaf3d32161" />
 
 ---
 
